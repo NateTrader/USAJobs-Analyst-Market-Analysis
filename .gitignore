@@ -1,0 +1,16 @@
+# Credentials — never upload these
+config.py
+.env
+
+# Output files — these get regenerated each run
+usajobs_analysis.csv
+usajobs_analysis_skills.csv
+
+# Python cache files — not needed on GitHub
+__pycache__/
+*.pyc
+*.pyo
+
+# Spyder project files
+.spyproject/
+*.spyproject
